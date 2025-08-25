@@ -1,15 +1,13 @@
-# Тестовое задание для компании UCar<>TopDoer
+# Тестовое задание
 
 ## Ссылка на текст задания: 
 https://docs.google.com/forms/d/e/1FAIpQLSd26c_iTmKiW7Cme-rDj56ZJuvNvtSaKwPQP9RMc0MILiBv1A/viewform
 
 
 ## Запуск проекта:
-
-### Вариант 1:
-    Запуск в Docker контейнере (Рекомендуемый). Для этого выполните следующие шаги:
+    Запуск в Docker контейнере. Для этого выполните следующие шаги:
     1. Скачайте репозиторий проекта на свою локальную машину командой:
-        git clone https://github.com/KirillAyvazov/test_case_for_UCarTopDoer
+        git clone https://github.com/KirillAyvazov/test_case_tasks
     2. Перейдите в корень проекта, где находится dockerfile
     3. Выполните команду: docker build -t test_case .
     4. Дождитесь установки всех компонентов
