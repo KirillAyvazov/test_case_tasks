@@ -7,7 +7,7 @@ https://docs.google.com/forms/d/e/1FAIpQLSd26c_iTmKiW7Cme-rDj56ZJuvNvtSaKwPQP9RM
 ## Запуск проекта:
     Запуск в Docker контейнере. Для этого выполните следующие шаги:
     1. Скачайте репозиторий проекта на свою локальную машину командой:
-        git clone https://github.com/KirillAyvazov/test_case_tasks
+        git clone https://github.com/KirillAyvazov/test_case_tasks.git
     2. Перейдите в корень проекта, где находится dockerfile
     3. Выполните команду: docker build -t test_case .
     4. Дождитесь установки всех компонентов
